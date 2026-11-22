@@ -551,6 +551,18 @@ export default function PortfolioExperience() {
         <a href="https://github.com/cozyartz" {...external}>
           <Github size={18} /> GitHub <ArrowUpRight size={16} />
         </a>
+        <a
+          href="https://www.f6s.com/member/andrea-cozart-lundin2?follow=1"
+          title="Follow Andrea Cozart-Lundin on F6S"
+          {...external}
+        >
+          <img
+            src="https://www.f6s.com/images/f6s-follow-secondary.png"
+            width={78}
+            height={22}
+            alt="Follow Andrea Cozart-Lundin on F6S"
+          />
+        </a>
         <a href="#top">Back to top ↑</a>
       </footer>
     </div>
