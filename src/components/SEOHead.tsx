@@ -167,7 +167,7 @@ const SEOHead: React.FC<SEOHeadProps> = ({
     updateMeta("author", "Andrea Cozart-Lundin");
     updateMeta(
       "keywords",
-      "Andrea Cozart-Lundin, State of Stick Co, connected products, creative technologist, ArtPrize, laser fabrication, NFC products, QR experiences, public art, FAA Part 107, full stack developer, React, TypeScript, Cloudflare, Battle Creek Michigan",
+      "Andrea Cozart-Lundin, State of Stick Co, connected products, creative technologist, laser fabrication, NFC products, QR experiences, public art, FAA Part 107, full stack developer, React, TypeScript, Cloudflare, Battle Creek Michigan",
     );
     updateMeta("robots", "index, follow");
     updateMeta("googlebot", "index, follow");

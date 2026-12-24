@@ -6,37 +6,12 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://andreacozart.me/</loc>
-    <lastmod>2025-07-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://andreacozart.me/Cozy1.png</image:loc>
-      <image:title>Andrea Cozart-Lundin Profile Photo</image:title>
-      <image:caption>Andrea Cozart-Lundin, Full Stack Developer and Creative Technologist from Battle Creek, Michigan</image:caption>
+      <image:loc>https://andreacozart.me/connected-products.webp</image:loc>
+      <image:title>State of Stick connected emblems</image:title>
+      <image:caption>Metallic-finish State of Stick emblems</image:caption>
     </image:image>
-  </url>
-  <url>
-    <loc>https://andreacozart.me/#education</loc>
-    <lastmod>2025-07-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://andreacozart.me/#projects</loc>
-    <lastmod>2025-07-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://andreacozart.me/#skills</loc>
-    <lastmod>2025-07-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://andreacozart.me/#contact</loc>
-    <lastmod>2025-07-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 </urlset>

@@ -1,5 +1,5 @@
 // Web Vitals monitoring for Core Web Vitals tracking
-// This helps monitor FCP, LCP, FID, CLS, and TTFB
+// This helps monitor FCP, LCP, INP, CLS, and TTFB
 
 interface Metric {
   name: string;
@@ -34,13 +34,13 @@ const sendToAnalytics = (metric: Metric) => {
 // Function to get web vitals
 export const getWebVitals = async () => {
   try {
-    const { getCLS, getFID, getFCP, getLCP, getTTFB } = await import('web-vitals');
+    const { onCLS, onINP, onFCP, onLCP, onTTFB } = await import('web-vitals');
     
-    getCLS(sendToAnalytics);
-    getFID(sendToAnalytics);
-    getFCP(sendToAnalytics);
-    getLCP(sendToAnalytics);
-    getTTFB(sendToAnalytics);
+    onCLS(sendToAnalytics);
+    onINP(sendToAnalytics);
+    onFCP(sendToAnalytics);
+    onLCP(sendToAnalytics);
+    onTTFB(sendToAnalytics);
   } catch (error) {
     console.log('Web Vitals not available:', error);
   }

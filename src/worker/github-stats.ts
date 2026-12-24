@@ -130,12 +130,11 @@ export default {
     try {
       // ONLY use cached data - never fallback to API calls during visitor requests
       const cacheKey = `github-stats:${username}`;
-      let cachedStats = null;
+      let cachedStats: { data: GitHubStats } | null = null;
       
       if (env.GITHUB_STATS_KV) {
         try {
-          const cached = await env.GITHUB_STATS_KV.get(cacheKey, 'json');
-          cachedStats = cached;
+          cachedStats = await env.GITHUB_STATS_KV.get<{ data: GitHubStats }>(cacheKey, 'json');
         } catch (kvError) {
           console.warn('KV error:', kvError);
         }

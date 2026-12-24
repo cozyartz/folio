@@ -471,12 +471,6 @@ export default function PortfolioExperience() {
               "Explore the platform",
               "https://stateofstick.co/platform",
             ],
-            [
-              "Art that invites participation",
-              "Public art and connected storytelling that make an audience part of the experience. Explore the State of Stick ArtPrize initiative and its physical-to-digital ideas.",
-              "Explore ArtPrize",
-              "https://stateofstick.co/artprize",
-            ],
           ].map(([title, text, action, href], index) => (
             <div className="capability-row" key={title}>
               <h3>
