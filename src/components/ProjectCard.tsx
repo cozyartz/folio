@@ -6,7 +6,7 @@ interface ProjectCardProps {
   title: string;
   description: string;
   technologies: string[];
-  githubUrl: string;
+  githubUrl?: string;
   liveUrl?: string;
   stars: number;
   forks: number;
@@ -43,14 +43,16 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
             {title}
           </h3>
           <div className="flex gap-2">
-            <a
-              href={githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 rounded-lg bg-white/10 hover:bg-white/20 transition-colors duration-300 group/btn"
-            >
-              <Github className="w-5 h-5 text-white group-hover/btn:text-blue-300 transition-colors duration-300" />
-            </a>
+            {githubUrl && (
+              <a
+                href={githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 rounded-lg bg-white/10 hover:bg-white/20 transition-colors duration-300 group/btn"
+              >
+                <Github className="w-5 h-5 text-white group-hover/btn:text-blue-300 transition-colors duration-300" />
+              </a>
+            )}
             {liveUrl && (
               <a
                 href={liveUrl}

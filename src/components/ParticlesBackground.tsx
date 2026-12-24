@@ -1,22 +1,33 @@
-import React, { useCallback } from 'react';
-import Particles from '@tsparticles/react';
+import React, { useEffect, useState } from 'react';
+import Particles, { initParticlesEngine } from '@tsparticles/react';
 import { loadSlim } from '@tsparticles/slim';
-import type { Engine } from '@tsparticles/engine';
+
+let engineReady: Promise<void> | undefined;
 
 const ParticlesBackground: React.FC = () => {
-  const particlesInit = useCallback(async (engine: Engine) => {
-    await loadSlim(engine);
+  const [ready, setReady] = useState(false);
+
+  useEffect(() => {
+    let mounted = true;
+    engineReady ??= initParticlesEngine(loadSlim).catch((error: unknown) => {
+      engineReady = undefined;
+      throw error;
+    });
+    void engineReady.then(() => {
+      if (mounted) setReady(true);
+    }, (error: unknown) => {
+      console.error('Unable to initialize the particles background', error);
+    });
+    return () => {
+      mounted = false;
+    };
   }, []);
 
-  const particlesLoaded = useCallback(async () => {
-    // Optional: Handle when particles are loaded
-  }, []);
+  if (!ready) return null;
 
   return (
     <Particles
       id="tsparticles"
-      init={particlesInit}
-      loaded={particlesLoaded}
       options={{
         background: {
           color: {
@@ -69,7 +80,6 @@ const ParticlesBackground: React.FC = () => {
           number: {
             density: {
               enable: true,
-              area: 800,
             },
             value: 80,
           },
